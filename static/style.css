@@ -1,0 +1,50 @@
+body {
+    background: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    background: #fff;
+    max-width: 700px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 30px 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 30px;
+    color: #0077cc;
+}
+
+.grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.grid-item {
+    background: #e6f0fb;
+    padding: 20px 15px;
+    border-radius: 8px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0, 119, 204, 0.15);
+}
+
+.grid-item h3 {
+    margin-bottom: 12px;
+    color: #005999;
+    font-size: 18px;
+}
+
+.grid-item p {
+    font-size: 16px;
+    margin: 5px 0;
+}
